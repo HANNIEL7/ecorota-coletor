@@ -1,0 +1,11 @@
+node_modules
+.expo
+.git
+.github
+dist
+web-build
+coverage
+.env
+.env.local
+docs
+*.md

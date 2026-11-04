@@ -1,29 +1,32 @@
-# Node
+# Dependências
 node_modules/
-npm-debug.log
-yarn-error.log
 
 # Expo
 .expo/
 .expo-shared/
 dist/
 web-build/
+expo-env.d.ts
 
-# Native
-*.orig.*
+# Builds nativos gerados pelo prebuild
+/android
+/ios
+
+# Credenciais e certificados
 *.jks
 *.p8
 *.p12
 *.key
+*.pem
 *.mobileprovision
 
-# Metro
-.metro-health-check*
-
-# Env
+# Variáveis de ambiente (o .env.example É versionado)
 .env
 .env.local
 .env.*.local
+
+# Metro
+.metro-health-check*
 
 # TypeScript
 *.tsbuildinfo
@@ -31,15 +34,17 @@ web-build/
 # Testes
 coverage/
 
+# Logs
+npm-debug.log*
+yarn-error.log*
+logs/
+*.log
+
 # Editor
 .vscode/
 .idea/
 *.iml
 
-# OS
+# Sistema operacional
 .DS_Store
 Thumbs.db
-
-# Logs
-logs/
-*.log
