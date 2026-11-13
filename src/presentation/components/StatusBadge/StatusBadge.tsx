@@ -5,18 +5,18 @@ import { colors } from '../../theme/colors';
 type BadgeVariant = 'success' | 'danger' | 'warning' | 'info' | 'neutral';
 
 interface StatusBadgeProps {
-  label: string
-  variant: BadgeVariant;
-  dont?: boolean; // bolinha antes do texto, como " ● Online"
+  label: string;
+  variant?: BadgeVariant;
+  dot?: boolean; // bolinha antes do texto, como "● Online"
 }
 
-const variantStyles: Record<BadgeVariant, {bg: string, text: string}> = {
+const variantStyles: Record<BadgeVariant, { bg: string; text: string }> = {
   success: { bg: colors.primaryLight, text: colors.primaryDark },
   danger: { bg: colors.dangerLight, text: colors.danger },
   warning: { bg: colors.warningLight, text: colors.warning },
   info: { bg: colors.infoLight, text: colors.info },
   neutral: { bg: '#F0F0F0', text: colors.textSecondary },
-}
+};
 
 export function StatusBadge({ label, variant = 'neutral', dot = false }: StatusBadgeProps) {
   const style = variantStyles[variant];

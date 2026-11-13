@@ -1,0 +1,65 @@
+{
+  "planHash": "a32e170cfd18f93287f417da12c58b42927cff254420b275ac114fdadb33beec",
+  "phase": "baseline",
+  "recordedAtUtc": "2026-11-13T16:40:51.4816502Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "typecheck",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 2,
+        "outputSample": "\n\u003E ecorota-coletor@1.0.0 typecheck\n\u003E tsc --noEmit\n\nsrc/presentation/components/BottomNav/BottomNav.tsx(24,7): error TS1109: Expression expected.\nsrc/presentation/components/BottomNav/BottomNav.tsx(26,2): error TS1005: \u0027}\u0027 expected.\n",
+        "durationMs": 1405
+      },
+      {
+        "name": "lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "\n\u003E ecorota-coletor@1.0.0 lint\n\u003E eslint .\n\n\n/home/hanniel/ecorota-coletor/src/presentation/components/BottomNav/BottomNav.tsx\n  24:6  error  Parsing error: Expression expected\n\n\u2716 1 problem (1 error, 0 warnings)\n\n",
+        "durationMs": 3230
+      }
+    ],
+    "executions": [
+      {
+        "source": "typecheck",
+        "resolvedExecutable": "/usr/bin/npm",
+        "args": [
+          "run",
+          "typecheck"
+        ],
+        "cwd": "/home/hanniel/ecorota-coletor",
+        "env": {},
+        "prependPath": [],
+        "platform": "linux"
+      },
+      {
+        "source": "lint",
+        "resolvedExecutable": "/usr/bin/npm",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "/home/hanniel/ecorota-coletor",
+        "env": {},
+        "prependPath": [],
+        "platform": "linux"
+      }
+    ]
+  }
+}

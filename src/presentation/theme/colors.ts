@@ -1,5 +1,5 @@
 export const colors = {
-  primary: '#1f8A4C',
+  primary: '#1F8A4C',
   primaryDark: '#14532D',
   primaryLight: '#EAF7EF',
 
@@ -12,12 +12,11 @@ export const colors = {
   info: '#2563EB',
   infoLight: '#DBEAFE',
 
-  navy: '#1E3A5F', // botão "Chamar garagem"/ Rádio
+  navy: '#1E3A5F', // botão "Chamar Garagem / Rádio"
 
   textPrimary: '#333333',
   textSecondary: '#666666',
   border: '#E2E2E2',
   white: '#FFFFFF',
   background: '#F5F7F6',
-
 } as const;
