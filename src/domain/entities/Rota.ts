@@ -1,1 +1,10 @@
-export {};
+import { PontoDeColeta } from './PontoDeColeta';
+
+export interface Rota {
+  id: string;
+  equipeNome: string; // "Equipe Sul 04"
+  veiculo: string; // "Caminhão 182"
+  pontos: PontoDeColeta[];
+  tempoDecorridoMin: number;
+  volumeRecolhidoTon: number;
+}
