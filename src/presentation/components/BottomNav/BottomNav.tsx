@@ -3,7 +3,7 @@ import { View, TouchableOpacity, Text, StyleSheet } from 'react-native';
 import { Route, MapPin, ClipboardList, User } from 'lucide-react-native';
 import { colors } from '../../theme/colors';
 
-type TabKey = 'minhaRota' | 'pontoAtual' | 'historico' | 'perfil';
+export type TabKey = 'minhaRota' | 'pontoAtual' | 'historico' | 'perfil';
 
 const tabs: { key: TabKey; label: string; Icon: typeof Route }[] = [
   { key: 'minhaRota', label: 'Minha Rota', Icon: Route },

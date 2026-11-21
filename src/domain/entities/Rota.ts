@@ -2,9 +2,10 @@ import { PontoDeColeta } from './PontoDeColeta';
 
 export interface Rota {
   id: string;
-  equipeNome: string; // "Equipe Sul 04"
-  veiculo: string; // "Caminhão 182"
-  data: Date;
+  codigo: string; // "04B"
+  setor: string; // "Sul"
+  equipeNome: string;
+  veiculo: string;
   pontos: PontoDeColeta[];
   tempoDecorridoMin: number;
   volumeRecolhidoTon: number;

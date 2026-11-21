@@ -1,1 +1,1 @@
-export {};
+export type PapelEquipe = 'Motorista' | 'Coletor Líder' | 'Coletor';

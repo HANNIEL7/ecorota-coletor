@@ -21,3 +21,6 @@ export function proximoPonto(rota: Rota) {
 export function podeFinalizar(rota: Rota): boolean {
   return rota.pontos.every((p) => p.status !== StatusPonto.PENDENTE && p.status !== StatusPonto.EXTRA);
 }
+export function buscarPonto(rota: Rota, pontoId: string) {
+  return rota.pontos.find((p) => p.id === pontoId);
+}

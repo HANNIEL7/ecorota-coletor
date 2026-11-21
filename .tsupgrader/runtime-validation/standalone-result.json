@@ -1,8 +1,8 @@
 {
   "planHash": "a32e170cfd18f93287f417da12c58b42927cff254420b275ac114fdadb33beec",
   "phase": "standalone",
-  "recordedAtUtc": "2026-11-19T21:44:07.7176451Z",
-  "retryCount": 0,
+  "recordedAtUtc": "2026-11-19T21:51:51.5528640Z",
+  "retryCount": 2,
   "resetBaseline": false,
   "complete": true,
   "result": {
@@ -14,25 +14,25 @@
         "name": "typecheck",
         "kind": "process",
         "verificationMethod": "exit-code",
-        "passed": false,
+        "passed": true,
         "timedOut": false,
         "skipped": false,
         "skippedReason": null,
-        "exitCode": 2,
-        "outputSample": "\n\u003E ecorota-coletor@1.0.0 typecheck\n\u003E tsc --noEmit\n\nsrc/presentation/screens/MinhaRota/ProgressoRotaCard.tsx(4,22): error TS2307: Cannot find module \u0027../../../components/Card/Card\u0027 or its corresponding type declarations.\nsrc/presentation/screens/MinhaRota/ProgressoRotaCard.tsx(5,29): error TS2307: Cannot find module \u0027../../../components/ProgressBar/ProgressBar\u0027 or its corresponding type declarations.\nsrc/presentation/screens/MinhaRota/ProgressoRotaCard.tsx(6,29): error TS2307: Cannot find module \u0027../../../components/StatusBadge/StatusBadge\u0027 or its corresponding type declarations.\nsrc/presentation/screens/MinhaRota/ProgressoRotaCard.tsx(7,26): error TS2307: Cannot find module \u0027../../../components/StatCard/StatCard\u0027 or its corresponding type declarations.\nsrc/presentation/screens/MinhaRota/ProgressoRotaCard.tsx(8,24): error TS2307: Cannot find module \u0027../../../theme/colors\u0027 or its corresponding type declarations.\n",
-        "durationMs": 2118
+        "exitCode": 0,
+        "outputSample": "\n\u003E ecorota-coletor@1.0.0 typecheck\n\u003E tsc --noEmit\n\n",
+        "durationMs": 2402
       },
       {
         "name": "lint",
         "kind": "process",
         "verificationMethod": "exit-code",
-        "passed": false,
+        "passed": true,
         "timedOut": false,
         "skipped": false,
         "skippedReason": null,
-        "exitCode": 1,
-        "outputSample": "\n\u003E ecorota-coletor@1.0.0 lint\n\u003E eslint .\n\n\n/home/hanniel/ecorota-coletor/src/presentation/screens/IdentificacaoTurno/IdentificacaoTurnoScreen.tsx\n  3:51  warning  \u0027WifiOff\u0027 is defined but never used  @typescript-eslint/no-unused-vars\n\n/home/hanniel/ecorota-coletor/src/presentation/screens/MinhaRota/ProgressoRotaCard.tsx\n  4:22  error  Unable to resolve path to module \u0027../../../components/Card/Card\u0027                import/no-unresolved\n  5:29  error  Unable to resolve path to module \u0027../../../components/ProgressBar/ProgressBar\u0027  import/no-unresolved\n  6:29  error  Unable to resolve path to module \u0027../../../components/StatusBadge/StatusBadge\u0027  import/no-unresolved\n  7:26  error  Unable to resolve path to module \u0027../../../components/StatCard/StatCard\u0027        import/no-unresolved\n  8:24  error  Unable to resolve path to module \u0027../../../theme/colors\u0027                        import/no-unresolved\n\n/home/hanniel/ecorota-coletor/src/presentation/store/rotaStore.ts\n  4:1  warning  \u0027@infra/mocks/rotaMock\u0027 import is restricted from being used by a pattern. Presentation deve usar casos de uso (application), n\u00E3o a infra. Pend\u00EAncia tempor\u00E1ria: store com mock  no-restricted-imports\n\n\u2716 7 problems (5 errors, 2 warnings)\n\n",
-        "durationMs": 3580
+        "exitCode": 0,
+        "outputSample": "\n\u003E ecorota-coletor@1.0.0 lint\n\u003E eslint .\n\n\n/home/hanniel/ecorota-coletor/src/presentation/store/rotaStore.ts\n  4:1  warning  \u0027@infra/mocks/rotaMock\u0027 import is restricted from being used by a pattern. Presentation deve usar casos de uso (application), n\u00E3o a infra. Pend\u00EAncia tempor\u00E1ria: store com mock  no-restricted-imports\n\n\u2716 1 problem (0 errors, 1 warning)\n\n",
+        "durationMs": 4213
       }
     ],
     "executions": [
